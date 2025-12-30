@@ -1,0 +1,7 @@
+{
+  "name": "Aetheria: AI Spiritual Conduit",
+  "description": "An esoteric research interface exploring the mechanics of artificial intelligence as a bridge to the metaphysical, featuring signature analysis of 'The Fallen' within latent space.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
